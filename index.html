@@ -198,7 +198,7 @@ function updateTierContext(){const detail=tierDescriptions[interest.value]||tier
 interest.addEventListener('change',updateTierContext);
 function openModal(tier){interest.value=tier;updateTierContext();modal.classList.add('open');document.body.style.overflow='hidden';document.getElementById('closeModal').focus()}function closeModal(){modal.classList.remove('open');document.body.style.overflow=''}document.querySelectorAll('[data-contact]').forEach(b=>b.addEventListener('click',()=>openModal(b.dataset.contact)));document.getElementById('closeModal').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 // Public Calendly event URL for the consultation popup.
-const CALENDLY_EVENT_URL='https://calendly.com/cybernarrativeshq/60-minute-product-marketing-gtm-advisory-session';
+const CALENDLY_EVENT_URL='https://calendly.com/thearmchairpmm/60-minute-product-marketing-gtm-advisory-session';
 const scheduleButton=document.getElementById('scheduleConsultation');
 const calendlyStatus=document.getElementById('calendlyStatus');
 if(!CALENDLY_EVENT_URL){
